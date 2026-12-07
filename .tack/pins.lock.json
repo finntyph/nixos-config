@@ -1,0 +1,71 @@
+{
+  "$declared": {
+    "home-manager": "github:nix-community/home-manager",
+    "mango": "github:mangowm/mango",
+    "osu-stable": "github:gaavin/nix-osu-stable",
+    "scenefx": "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc",
+    "snfm": "github:finntyph/snfm/nix-flake",
+    "sni": "github:finntyph/sni/nix-flake"
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+    "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+    "lastModified": 1796619730,
+    "public": true
+  },
+  "mango": {
+    "type": "github",
+    "owner": "mangowm",
+    "repo": "mango",
+    "rev": "f6a8bd84e9a733aefc4574ced7654f610ecfb9e6",
+    "narHash": "sha256-meRPOuGXmsp+PTpvV17M2UdMNBAEoDTDRI0GCO2lJvY=",
+    "lastModified": 1796622798,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst",
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
+    "lastModified": 1795761588
+  },
+  "osu-stable": {
+    "type": "github",
+    "owner": "gaavin",
+    "repo": "nix-osu-stable",
+    "rev": "3c9de2d8b83eb4340c95d7e8ea426e488f2bce28",
+    "narHash": "sha256-KBTLKezVkG+cXGCCBkyTtsQePg+aPDRYaFiT3EH0W10=",
+    "lastModified": 1788718363,
+    "public": true
+  },
+  "scenefx": {
+    "type": "github",
+    "owner": "wlrfx",
+    "repo": "scenefx",
+    "rev": "37ccd723bef49e6891156ffafce8f549f01446cc",
+    "narHash": "sha256-vUjLG6eubEhJJVa9LPygIcVmNoHwYbSUTJcWEcbxnU4=",
+    "lastModified": 1782624992,
+    "public": true
+  },
+  "snfm": {
+    "type": "github",
+    "owner": "finntyph",
+    "repo": "snfm",
+    "rev": "ddc318d43684c2c3a023bfdb8aebe7a72862e1f0",
+    "narHash": "sha256-HEV9vgfWBREX1rcO3hlmTgVkleluka1JCJHdJqB4pCo=",
+    "lastModified": 1796000620,
+    "public": true
+  },
+  "sni": {
+    "type": "github",
+    "owner": "finntyph",
+    "repo": "sni",
+    "rev": "e212479e813fb762fe79d8fc13d57fa985751e6a",
+    "narHash": "sha256-reIc5ZpxrTQqXmfB1wKZdkjfGtVYT5loN8wBZtdQRa0=",
+    "lastModified": 1796000715,
+    "public": true
+  }
+}
