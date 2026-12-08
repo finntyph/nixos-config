@@ -6,10 +6,10 @@
     ./ghostty.nix
     ./git.nix
     ./helix.nix
-    # ./neovim.nix
     ./obs-studio.nix
     ./osu-stable.nix
     ./packages.nix
+    ./yazi.nix
     ./zsh.nix
   ];
 }

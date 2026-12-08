@@ -2,10 +2,11 @@
   "$declared": {
     "home-manager": "github:nix-community/home-manager",
     "mango": "github:mangowm/mango",
+    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "osu-stable": "github:gaavin/nix-osu-stable",
     "scenefx": "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc",
-    "snfm": "github:finntyph/snfm/nix-flake",
-    "sni": "github:finntyph/sni/nix-flake"
+    "snfm": "git+https://github.com/zig-for/snfm.git?submodules=1",
+    "sni": "github:alttpo/sni"
   },
   "home-manager": {
     "type": "github",
@@ -20,17 +21,19 @@
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "f6a8bd84e9a733aefc4574ced7654f610ecfb9e6",
-    "narHash": "sha256-meRPOuGXmsp+PTpvV17M2UdMNBAEoDTDRI0GCO2lJvY=",
-    "lastModified": 1796622798,
+    "rev": "46d1b5e820a1f633a15c3d342c6903125d632846",
+    "narHash": "sha256-B7lyzBkpLzfwLNxS7X0TiP3/dD6wiAmi/LHB1t2i1nE=",
+    "lastModified": 1796649964,
     "public": true
   },
   "nixpkgs": {
-    "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst",
-    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
-    "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
-    "lastModified": 1795761588
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880,
+    "public": true
   },
   "osu-stable": {
     "type": "github",
@@ -51,21 +54,21 @@
     "public": true
   },
   "snfm": {
-    "type": "github",
-    "owner": "finntyph",
-    "repo": "snfm",
-    "rev": "ddc318d43684c2c3a023bfdb8aebe7a72862e1f0",
-    "narHash": "sha256-HEV9vgfWBREX1rcO3hlmTgVkleluka1JCJHdJqB4pCo=",
-    "lastModified": 1796000620,
-    "public": true
+    "type": "git",
+    "url": "https://github.com/zig-for/snfm.git",
+    "ref": "HEAD",
+    "rev": "5cf036a089b97d345f2a8438000503868164b56b",
+    "narHash": "sha256-O2qxSx5kx+jdVBdRQsYSowTDy/9IIMqfjNA6pc8uBng=",
+    "lastModified": 1783486971,
+    "submodules": true
   },
   "sni": {
     "type": "github",
-    "owner": "finntyph",
+    "owner": "alttpo",
     "repo": "sni",
-    "rev": "e212479e813fb762fe79d8fc13d57fa985751e6a",
-    "narHash": "sha256-reIc5ZpxrTQqXmfB1wKZdkjfGtVYT5loN8wBZtdQRa0=",
-    "lastModified": 1796000715,
+    "rev": "0f45b25723d86463f95eec93e43824e5d93da94f",
+    "narHash": "sha256-xzXh95pmQG/5ID8doiacNIS/rYq3ymy6y2+UTzCrqYk=",
+    "lastModified": 1794853055,
     "public": true
   }
 }

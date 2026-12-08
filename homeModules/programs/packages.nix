@@ -14,6 +14,5 @@
     unzip
     vlc
     wl-clipboard
-    yazi
   ];
 }

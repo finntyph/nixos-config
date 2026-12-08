@@ -1,6 +1,6 @@
-{ inputs, pkgs, ... }:
+{ pkgs, ... }:
 let
-  sni = inputs.sni.packages.${pkgs.stdenv.hostPlatform.system}.sni;
+  sni = pkgs.callPackage ../pkgs/sni.nix { };
 in
 {
   # Drawing tablet driver

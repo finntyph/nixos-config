@@ -1,29 +1,24 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
+
 {
   programs.helix = {
     enable = true;
+    defaultEditor = true;
+
     settings = {
-      theme = "autumn_night_transparent";
-      editor.cursor-shape = {
-        normal = "block";
-        insert = "bar";
-        select = "underline";
+      theme = "matugen";
+      editor = {
+        line-number = "relative";
+        cursorline = true;
+        true-color = true;
+        lsp.display-messages = true;
       };
     };
 
-    languages.language = [
-      {
-        name = "nix";
-        auto-format = true;
-        formatter.command = lib.getExe pkgs.nixfmt;
-      }
+    # Example LSPs available globally to Helix
+    extraPackages = with pkgs; [
+      nixd
+      nil
     ];
-
-    themes = {
-      autumn_night_transparent = {
-        "inherits" = "autumn_night";
-        "ui.background" = { };
-      };
-    };
   };
 }
