@@ -1,11 +1,10 @@
 { ... }:
 {
   imports = [
-    ./cursor.nix
     ./fuzzel.nix
-    ./mako.nix
+    # ./mako.nix
     ./mango
-    ./theme
+    # ./theme
     ./waybar.nix
   ];
 }

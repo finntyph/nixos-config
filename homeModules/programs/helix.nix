@@ -6,7 +6,6 @@
     defaultEditor = true;
 
     settings = {
-      theme = "matugen";
       editor = {
         line-number = "relative";
         cursorline = true;

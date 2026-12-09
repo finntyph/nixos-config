@@ -2,22 +2,17 @@
 {
   fonts = {
     packages = with pkgs; [
-      noto-fonts
-      noto-fonts-cjk-sans
-      noto-fonts-color-emoji
-      liberation_ttf
+      dina-font
       fira
       fira-code
       fira-code-symbols
+      liberation_ttf
       mplus-outline-fonts.githubRelease
-      dina-font
+      noto-fonts
+      noto-fonts-cjk-sans
+      noto-fonts-color-emoji
       proggyfonts
+      victor-mono
     ];
-    fontconfig = {
-      defaultFonts = {
-        emoji = [ "Noto Color Emoji" ];
-      };
-      useEmbeddedBitmaps = true;
-    };
   };
 }

@@ -1,12 +1,14 @@
 {
   "$declared": {
     "home-manager": "github:nix-community/home-manager",
+    "luciole": "github:noctalia-dev/luciole",
     "mango": "github:mangowm/mango",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "osu-stable": "github:gaavin/nix-osu-stable",
     "scenefx": "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc",
     "snfm": "git+https://github.com/zig-for/snfm.git?submodules=1",
-    "sni": "github:alttpo/sni"
+    "sni": "github:alttpo/sni",
+    "stylix": "github:nix-community/stylix"
   },
   "home-manager": {
     "type": "github",
@@ -15,6 +17,15 @@
     "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
     "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
     "lastModified": 1796619730,
+    "public": true
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "ff27a2d0248b1b474791384b8a2d045b66bad8ac",
+    "narHash": "sha256-z1tm5VGjyannVtNf/gEKgBQoAMqrMm4m5qlHd2heBoo=",
+    "lastModified": 1796763304,
     "public": true
   },
   "mango": {
@@ -69,6 +80,15 @@
     "rev": "0f45b25723d86463f95eec93e43824e5d93da94f",
     "narHash": "sha256-xzXh95pmQG/5ID8doiacNIS/rYq3ymy6y2+UTzCrqYk=",
     "lastModified": 1794853055,
+    "public": true
+  },
+  "stylix": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "stylix",
+    "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
+    "narHash": "sha256-EL5vU9eD5SHjqjgd7XnTiAUGw2YQWBXVftq3Q709tFw=",
+    "lastModified": 1796333424,
     "public": true
   }
 }

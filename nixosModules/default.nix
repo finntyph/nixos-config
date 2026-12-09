@@ -11,6 +11,7 @@
     ./nix.nix
     ./packages.nix
     ./peripherals.nix
+    ./stylix.nix
     ./users.nix
   ];
 }

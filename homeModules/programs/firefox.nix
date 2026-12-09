@@ -9,13 +9,6 @@
 
     policies = {
       ExtensionSettings = {
-        # Pywalfox
-        "pywalfox@frewacom.org" = {
-          install_url = "https://addons.mozilla.org/firefox/downloads/latest/pywalfox/latest.xpi";
-          installation_mode = "force_installed";
-        };
-
-        # uBlock Origin
         "uBlock0@raymondhill.net" = {
           install_url = "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi";
           installation_mode = "force_installed";
@@ -37,5 +30,10 @@
       OfferToSaveLogins = false;
       DisableTelemetry = true;
     };
+  };
+
+  stylix.targets.firefox = {
+    enable = true;
+    profileNames = [ "default" ];
   };
 }

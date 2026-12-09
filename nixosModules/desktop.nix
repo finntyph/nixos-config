@@ -7,9 +7,12 @@
 
   services.greetd = {
     enable = true;
-    settings.default_session = {
-      command = "${pkgs.tuigreet}/bin/tuigreet --time --remember --cmd mango";
-      user = "greeter";
+    settings = rec {
+      initial_session = {
+        command = "${pkgs.mango}/bin/mango";
+        user = "finn";
+      };
+    default_session = initial_session;
     };
   };
 

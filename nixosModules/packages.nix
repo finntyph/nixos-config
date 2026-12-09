@@ -5,13 +5,10 @@ in
 
 {
   environment.systemPackages = with pkgs; [
-    foot
     fuzzel
     git
     slurp
     snfm
-    thunar
-    vim
     wget
   ];
 

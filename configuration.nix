@@ -1,7 +1,4 @@
 {
-  config,
-  lib,
-  pkgs,
   ...
 }:
 let
@@ -14,6 +11,8 @@ in
     ./hardware-configuration.nix
     inputs.home-manager.nixosModules.default
     inputs.mango.nixosModules.mango
+    inputs.luciole.nixosModules.default
+    inputs.stylix.nixosModules.stylix
     ./nixosModules
   ];
 

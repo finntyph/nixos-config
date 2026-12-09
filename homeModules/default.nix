@@ -1,8 +1,9 @@
-{ inputs, pkgs, ... }:
+{ inputs, ... }:
 {
   imports = [
     inputs.mango.hmModules.mango
     inputs.osu-stable.homeModules.default
+    inputs.luciole.homeModules.default
     ./programs
     ./desktop
     ./system

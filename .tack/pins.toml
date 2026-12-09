@@ -81,3 +81,9 @@ url = "github:NixOS/nixpkgs/nixos-unstable"
 url = "git+https://github.com/zig-for/snfm.git?submodules=1"
 type = "fetch"
 submodules = true
+
+[inputs.stylix]
+url = "github:nix-community/stylix"
+
+[inputs.luciole]
+url = "github:noctalia-dev/luciole"

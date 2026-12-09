@@ -18,7 +18,7 @@ in
       # Applications and session
       "SUPER,Return,spawn,ghostty"
       "SUPER,space,spawn,fuzzel"
-      "SUPER,e,spawn,thunar"
+      "SUPER,e,spawn,luciole"
       "SUPER,q,killclient"
       "SUPER,Escape,quit"
       "SUPER,r,reload_config"

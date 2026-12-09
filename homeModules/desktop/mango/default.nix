@@ -1,4 +1,4 @@
-{ config, ... }:
+{ ... }:
 {
   imports = [
     ./appearance.nix
@@ -9,10 +9,5 @@
     ./rules.nix
   ];
 
-  wayland.windowManager.mango = {
-    enable = true;
-    # Wallpaper-generated border colors; sourced last so they win
-    settings.source = "${config.xdg.configHome}/mango/colors.conf";
-    bottomPrefixes = [ "source" ];
-  };
+  wayland.windowManager.mango.enable = true;
 }

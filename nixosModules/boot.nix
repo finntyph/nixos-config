@@ -1,10 +1,7 @@
 { pkgs, config, ... }:
 {
   boot = {
-    plymouth = {
-      enable = true;
-      theme = "bgrt";
-    };
+    plymouth.enable = true;
 
     consoleLogLevel = 3;
     kernelParams = [
@@ -16,6 +13,7 @@
     loader = {
       systemd-boot.enable = true;
       efi.canTouchEfiVariables = true;
+      timeout = 0;
     };
 
     kernelPackages = pkgs.linuxPackages_zen;
