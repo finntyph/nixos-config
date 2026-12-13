@@ -24,6 +24,7 @@
       "mango/workspaces" = {
         disable-scroll = true;
         hide-empty = true;
+        on-click = "activate";
         all-outputs = true;
       };
       clock.format = "{:%I:%M %p}";
@@ -52,35 +53,5 @@
         spacing = 5;
       };
     };
-
-    # colors.css is generated from the wallpaper (see ./theme)
-    style = ''
-      @import "colors.css";
-
-      * {
-        font-family: Noto Sans;
-        font-size: 13px;
-        border: none;
-        border-radius: 0;
-      }
-      window#waybar {
-        background: alpha(@surface, 0.85);
-        color: @on_surface;
-      }
-      #tags button {
-        padding: 0 8px;
-        color: @outline;
-      }
-      #tags button.occupied {
-        color: @on_surface;
-      }
-      #tags button.focused {
-        color: @on_primary;
-        background: @primary;
-      }
-      #mpris, #pulseaudio, #tray {
-        padding: 0 8px;
-      }
-    '';
   };
 }

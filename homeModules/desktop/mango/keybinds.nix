@@ -18,11 +18,10 @@ in
       # Applications and session
       "SUPER,Return,spawn,ghostty"
       "SUPER,space,spawn,fuzzel"
-      "SUPER,e,spawn,luciole"
+      "SUPER,e,spawn,ghostty -e yazi"
       "SUPER,q,killclient"
       "SUPER,Escape,quit"
       "SUPER,r,reload_config"
-      "SUPER+SHIFT,w,spawn,wallpaper --random"
 
       # Screenshots (region / whole desktop, copied to the clipboard)
       ''SUPER,p,spawn_shell,grim -g "$(slurp)" - | wl-copy''

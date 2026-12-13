@@ -3,7 +3,8 @@
 {
   programs.yazi = {
     enable = true;
-
+    enableZshIntegration = true;
+    
     # 1. Install the compress plugin from nixpkgs
     plugins = {
       inherit (pkgs.yaziPlugins) compress;

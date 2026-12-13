@@ -6,7 +6,9 @@
     krita
     osu-lazer-bin
     playerctl
+    poptracker
     slurp
+    swaybg
     telegram-desktop
     unzip
     vlc

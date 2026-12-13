@@ -7,6 +7,8 @@ in
   environment.systemPackages = with pkgs; [
     fuzzel
     git
+    perl
+    rofi
     slurp
     snfm
     wget

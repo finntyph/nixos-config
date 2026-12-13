@@ -14,6 +14,9 @@
       gh-env() {
         export GITHUB_TOKEN="$(${pkgs.gh}/bin/gh auth token)"
       }
+      if [[ $- == *i* ]]; then
+        fastfetch
+      fi
     '';
   };
 

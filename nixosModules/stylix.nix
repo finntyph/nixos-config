@@ -8,7 +8,7 @@
       size = 24;
     };
     
-    image = ./../../Pictures/wallpapers/casualtiesunknown.jpg;
+    image = ./../../Pictures/wallpapers/pokemon-village.jpg;
 
     polarity = "dark";
 
