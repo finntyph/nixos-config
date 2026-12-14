@@ -9,9 +9,9 @@ in
 
   imports = [
     ./hardware-configuration.nix
-    inputs.home-manager.nixosModules.default
+    <home-manager/nixos>
     inputs.mango.nixosModules.mango
-    inputs.luciole.nixosModules.default
+
     inputs.stylix.nixosModules.stylix
     ./nixosModules
   ];

@@ -6,7 +6,7 @@
     syntaxHighlighting.enable = true;
 
     shellAliases = {
-      nrs = "sudo -v && sudo nixos-rebuild switch --log-format internal-json -v |& nom --json";
+      nrs = "sudo -v && sudo nixos-rebuild switch --log-format internal-json -v --upgrade |& nom --json";
     };
 
     initContent = ''

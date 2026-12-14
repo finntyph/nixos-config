@@ -11,7 +11,10 @@
     ];
 
     loader = {
-      systemd-boot.enable = true;
+      limine = {
+        enable = true;
+        maxGenerations = 3;
+      };
       efi.canTouchEfiVariables = true;
       timeout = 0;
     };

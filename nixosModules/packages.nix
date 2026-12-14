@@ -11,6 +11,7 @@ in
     rofi
     slurp
     snfm
+    virt-manager
     wget
   ];
 
@@ -18,6 +19,8 @@ in
     enable = true;
     binfmt = true;
   };
+
+  programs.gamemode.enable = true;
 
   programs.nix-ld = {
     enable = true;

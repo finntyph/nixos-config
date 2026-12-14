@@ -11,6 +11,7 @@
       "audio"
       "video"
       "dialout"
+      "libvirtd"
     ];
   };
 

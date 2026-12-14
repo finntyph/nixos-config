@@ -5,6 +5,7 @@
     grim
     krita
     osu-lazer-bin
+    luciole
     playerctl
     poptracker
     slurp
@@ -14,6 +15,4 @@
     vlc
     wl-clipboard
   ];
-
-  programs.luciole.enable = true;
 }

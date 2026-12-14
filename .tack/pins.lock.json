@@ -1,59 +1,37 @@
 {
   "$declared": {
-    "home-manager": "github:nix-community/home-manager",
-    "luciole": "github:noctalia-dev/luciole",
     "mango": "github:mangowm/mango",
-    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
-    "osu-stable": "github:gaavin/nix-osu-stable",
+    "nix-gaming": "github:fufexan/nix-gaming",
     "scenefx": "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc",
     "snfm": "git+https://github.com/zig-for/snfm.git?submodules=1",
     "sni": "github:alttpo/sni",
     "stylix": "github:nix-community/stylix"
   },
-  "home-manager": {
-    "type": "github",
-    "owner": "nix-community",
-    "repo": "home-manager",
-    "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
-    "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
-    "lastModified": 1796710576,
-    "public": true
-  },
-  "luciole": {
-    "type": "github",
-    "owner": "noctalia-dev",
-    "repo": "luciole",
-    "rev": "ff27a2d0248b1b474791384b8a2d045b66bad8ac",
-    "narHash": "sha256-z1tm5VGjyannVtNf/gEKgBQoAMqrMm4m5qlHd2heBoo=",
-    "lastModified": 1796763304,
-    "public": true
-  },
   "mango": {
     "type": "github",
     "owner": "mangowm",
     "repo": "mango",
-    "rev": "a4549d37eac9791a692b44de2ce2a0a3eb646b61",
-    "narHash": "sha256-diSNbTOMC48iLTxHYYFAiF12zs+BKJrC5DnmLRyXTK4=",
-    "lastModified": 1796712143,
+    "rev": "a91b7667927b3337bc7afa0d2c55cdc2177ca624",
+    "narHash": "sha256-U71WNNCh9/ytBsvY7gpww+AjUCbLPWyzxxPNyPMHktY=",
+    "lastModified": 1797136078,
     "public": true
   },
-  "nixpkgs": {
+  "nix-gaming": {
+    "type": "github",
+    "owner": "fufexan",
+    "repo": "nix-gaming",
+    "rev": "dc465bfbe0a8ddc4787e672879e8f4c2adece9f5",
+    "narHash": "sha256-GaWYMfcVfi9IghHdJFtsdjMk/FqCV9opAg2DL6s8OJE=",
+    "lastModified": 1797166183,
+    "public": true
+  },
+  "nixpkgs-unstable": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-    "lastModified": 1796087880,
-    "public": true
-  },
-  "osu-stable": {
-    "type": "github",
-    "owner": "gaavin",
-    "repo": "nix-osu-stable",
-    "rev": "3c9de2d8b83eb4340c95d7e8ea426e488f2bce28",
-    "narHash": "sha256-KBTLKezVkG+cXGCCBkyTtsQePg+aPDRYaFiT3EH0W10=",
-    "lastModified": 1788718363,
-    "public": true
+    "rev": "0ae2bc1419c3f345984c2629e72e7a631820fa4d",
+    "narHash": "sha256-vXNVDVtvfiQuXthP0NHPFdNvvMTkGpx0UP8oddIWbNk=",
+    "lastModified": 1787070829
   },
   "scenefx": {
     "type": "github",
