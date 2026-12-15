@@ -1,7 +1,6 @@
 { ... }:
 {
   imports = [
-    ./discord.nix
     ./fastfetch.nix
     ./firefox.nix
     ./ghostty.nix

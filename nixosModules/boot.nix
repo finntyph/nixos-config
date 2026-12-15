@@ -16,7 +16,7 @@
         maxGenerations = 3;
       };
       efi.canTouchEfiVariables = true;
-      timeout = 0;
+      timeout = 3;
     };
 
     kernelPackages = pkgs.linuxPackages_zen;

@@ -34,7 +34,7 @@
       dark = "Papirus-Dark";  
     };
      
-    image = ./../../Pictures/wallpapers/pokemon-village.jpg;
+    image = /data/shared/Pictures/wallpapers/pokemon-village.jpg;
 
     polarity = "dark";
   };

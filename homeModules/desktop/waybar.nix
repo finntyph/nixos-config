@@ -46,7 +46,6 @@
           shutdown = "shutdown";
           reboot = "reboot";
           suspend = "suspend";
-          hibernate = "hibernate";
         };
       };
       tray = {

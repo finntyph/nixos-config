@@ -79,3 +79,9 @@ url = "github:nix-community/stylix"
 [inputs.nix-gaming]
 url = "github:fufexan/nix-gaming"
 exclude_follow = ["nixpkgs"]
+
+[inputs.nixpkgs-unstable]
+url = "github:NixOS/nixpkgs/nixos-unstable"
+
+[inputs.home-manager]
+url = "github:nix-community/home-manager"

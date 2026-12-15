@@ -2,6 +2,7 @@
 {
   home.packages = with pkgs; [
     brightnessctl
+    discord
     grim
     krita
     osu-lazer-bin
