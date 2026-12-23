@@ -9,6 +9,7 @@
     ./obs-studio.nix
     ./osu-stable.nix
     ./packages.nix
+    ./snfm.nix
     ./yazi.nix
     ./zsh.nix
   ];

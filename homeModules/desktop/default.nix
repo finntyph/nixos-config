@@ -1,8 +1,9 @@
 { ... }:
 {
   imports = [
+    ./ironbar
+    ./sway
     ./fuzzel.nix
-    ./mango
-    ./waybar.nix
+    # ./waybar.nix
   ];
 }

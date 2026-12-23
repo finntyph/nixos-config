@@ -1,20 +1,19 @@
-{ pkgs, ... }:
-let
-  snfm = pkgs.callPackage ../pkgs/snfm.nix { };
-in
-
+{ pkgs, inputs, ... }:
 {
-  environment.systemPackages = with pkgs; [
-    fuzzel
-    git
-    perl
-    rofi
-    slurp
-    snfm
-    virt-manager
-    wget
-  ];
-
+  environment.systemPackages = [
+      inputs.snes.packages."x86_64-linux".sni
+      pkgs.fuzzel
+      pkgs.git
+      pkgs.grim
+      pkgs.perl
+      pkgs.rofi
+      pkgs.slurp
+      pkgs.sway-contrib.grimshot
+      pkgs.ungoogled-chromium
+      pkgs.virt-manager
+      pkgs.wget
+    ];
+    
   programs.appimage = {
     enable = true;
     binfmt = true;

@@ -15,7 +15,6 @@ in
   imports = [
     ./hardware-configuration.nix
     ./nixosModules
-    inputs.mango.nixosModules.mango
     inputs.stylix.nixosModules.stylix
     inputs.home-manager.nixosModules.home-manager
   ];

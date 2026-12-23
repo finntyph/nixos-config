@@ -1,7 +1,6 @@
-{ inputs, lib, config, ... }:
+{ lib, config, pkgs, ... }:
 {
   imports = [
-    inputs.mango.hmModules.mango
     ./programs
     ./desktop
     ./system
@@ -15,6 +14,7 @@
     userDirs.enable = true;
   };
 
+  # Declare home folders and symlink to shared data folder
   home.file = lib.genAttrs
     [ "Desktop" "Documents" "Downloads" "Games" "Music" "Pictures"
     "PopTracker" "Projects" "Public" "Templates" "Videos" ]

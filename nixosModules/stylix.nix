@@ -11,13 +11,28 @@
     };
 
     fonts = {
-      monospace = {
-        package = pkgs.jetbrains-mono;
-        name = "JetBrains Mono";
-      };
       sansSerif = {
         package = pkgs.inter;
-        name = "Inter";
+        name = "Inter Variable";
+      };
+      serif = {
+        package = pkgs.noto-fonts;
+        name = "Noto Serif";
+      };
+      monospace = {
+        package = pkgs.nerd-fonts.jetbrains-mono;
+        name = "JetBrainsMono Nerd Font";
+      };
+      emoji = {
+        package = pkgs.noto-fonts-color-emoji;
+        name = "Noto Color Emoji";
+      };
+
+      sizes = {
+        applications = 12;
+        desktop = 18;
+        popups = 12;
+        terminal = 12;
       };
     };
     

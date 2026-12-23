@@ -1,76 +1,64 @@
 {
   "$declared": {
     "home-manager": "github:nix-community/home-manager",
-    "mango": "github:mangowm/mango",
+    "ironbar": "github:JakeStanger/ironbar",
     "nix-gaming": "github:fufexan/nix-gaming",
     "nixpkgs-unstable": "github:NixOS/nixpkgs/nixos-unstable",
-    "scenefx": "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc",
-    "snfm": "git+https://github.com/zig-for/snfm.git?submodules=1",
-    "sni": "github:alttpo/sni",
-    "stylix": "github:nix-community/stylix"
+    "snes": "git+https://git.sr.ht/~mulfok/snes-flakes",
+    "stylix": "github:nix-community/stylix",
+    "veadotube": "github:koffydrop/veadotube-nix"
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e2161c597c8ffcb518c28dd47bbd16db28a7cc9c",
-    "narHash": "sha256-T/W6s4fheYYbXMl5tEBDze285vLfC+EenwV7xyW8bRU=",
-    "lastModified": 1797319809,
+    "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+    "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+    "lastModified": 1797947730,
     "public": true
   },
-  "mango": {
+  "ironbar": {
     "type": "github",
-    "owner": "mangowm",
-    "repo": "mango",
-    "rev": "02163ca55e894147036abd20132a35224784a942",
-    "narHash": "sha256-h750bavpUbn1/vgMkkmJuiEGrsJB2sLf6Mm+DRTYn7c=",
-    "lastModified": 1797312243,
+    "owner": "JakeStanger",
+    "repo": "ironbar",
+    "rev": "e2ba4134d6f9377978ccbd94dd560d0ba8b88031",
+    "narHash": "sha256-gvD/I1dm8uaPWjL1d2xDL7GPAMMHzuA28n1RIVeb0Xk=",
+    "lastModified": 1797882985,
     "public": true
   },
   "nix-gaming": {
     "type": "github",
     "owner": "fufexan",
     "repo": "nix-gaming",
-    "rev": "dc465bfbe0a8ddc4787e672879e8f4c2adece9f5",
-    "narHash": "sha256-GaWYMfcVfi9IghHdJFtsdjMk/FqCV9opAg2DL6s8OJE=",
-    "lastModified": 1797166183,
+    "rev": "af82e508bed7eede9f382dbda21e88d66ee61629",
+    "narHash": "sha256-QKHmbIj6qVg3MSohrt5zDvAmTmyF1krGIA7tIPquA3U=",
+    "lastModified": 1798003874,
     "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+    "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
+    "lastModified": 1797493581
   },
   "nixpkgs-unstable": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-    "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
-    "lastModified": 1796840808,
+    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+    "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+    "lastModified": 1797460341,
     "public": true
   },
-  "scenefx": {
-    "type": "github",
-    "owner": "wlrfx",
-    "repo": "scenefx",
-    "rev": "37ccd723bef49e6891156ffafce8f549f01446cc",
-    "narHash": "sha256-vUjLG6eubEhJJVa9LPygIcVmNoHwYbSUTJcWEcbxnU4=",
-    "lastModified": 1782624992,
-    "public": true
-  },
-  "snfm": {
+  "snes": {
     "type": "git",
-    "url": "https://github.com/zig-for/snfm.git",
+    "url": "https://git.sr.ht/~mulfok/snes-flakes",
     "ref": "HEAD",
-    "rev": "5cf036a089b97d345f2a8438000503868164b56b",
-    "narHash": "sha256-O2qxSx5kx+jdVBdRQsYSowTDy/9IIMqfjNA6pc8uBng=",
-    "lastModified": 1783486971,
-    "submodules": true
-  },
-  "sni": {
-    "type": "github",
-    "owner": "alttpo",
-    "repo": "sni",
-    "rev": "0f45b25723d86463f95eec93e43824e5d93da94f",
-    "narHash": "sha256-xzXh95pmQG/5ID8doiacNIS/rYq3ymy6y2+UTzCrqYk=",
-    "lastModified": 1794853055,
-    "public": true
+    "rev": "0c128678a8516fa33da9715166bcac897cf64ad7",
+    "narHash": "sha256-3DOg8c8+VnFjYvi01KT2PZQMq7JI3DOJlo3WRKnQsM4=",
+    "lastModified": 1797997179
   },
   "stylix": {
     "type": "github",
@@ -79,6 +67,15 @@
     "rev": "e58bc9045048a20e8e69198b698924c3eac045e5",
     "narHash": "sha256-36R2EmHGmBeV716Au00MlA5Jwnf3nPrmLb2u4BNghdQ=",
     "lastModified": 1796772142,
+    "public": true
+  },
+  "veadotube": {
+    "type": "github",
+    "owner": "koffydrop",
+    "repo": "veadotube-nix",
+    "rev": "e71a0cae908233b26cecf771824914abc012bf71",
+    "narHash": "sha256-fEfwlA+ZxuU+EWOnQ/bWkWxjRTqFysparm1MN07vJEs=",
+    "lastModified": 1796403452,
     "public": true
   }
 }

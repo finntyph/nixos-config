@@ -6,12 +6,13 @@
 # shorturl schemes
 # scheme rest expands rest into {path}
 [shorturls]
-# gh = "github:{path}"
+gh = "github:{path}"
+srht = "git+https://git.sr.ht/{path}"
 
 # all_follow maps input names at every depth to the top-level pin they follow
 # opt out per-input with exclude_follow, scope with flake: or tack:
 [all_follow]
-nixpkgs = "nixpkgs-unstable"
+nixpkgs = "nixpkgs"
 # nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
 
 # recursively omit selected upstream inputs from every top-level pin
@@ -57,31 +58,24 @@ nixpkgs = "nixpkgs-unstable"
 #                   asset that isn't a release download
 [inputs]
 
-[inputs.mango]
-url = "github:mangowm/mango"
-follows = { scenefx = "scenefx" }
-
-[inputs.scenefx]
-url = "github:wlrfx/scenefx?rev=37ccd723bef49e6891156ffafce8f549f01446cc"
-
-[inputs.sni]
-url = "github:alttpo/sni"
-type = "fetch"
-
-[inputs.snfm]
-url = "git+https://github.com/zig-for/snfm.git?submodules=1"
-type = "fetch"
-submodules = true
-
 [inputs.stylix]
-url = "github:nix-community/stylix"
+url = "gh:nix-community/stylix"
 
 [inputs.nix-gaming]
-url = "github:fufexan/nix-gaming"
+url = "gh:fufexan/nix-gaming"
 exclude_follow = ["nixpkgs"]
 
 [inputs.nixpkgs-unstable]
-url = "github:NixOS/nixpkgs/nixos-unstable"
+url = "gh:NixOS/nixpkgs/nixos-unstable"
 
 [inputs.home-manager]
-url = "github:nix-community/home-manager"
+url = "gh:nix-community/home-manager"
+
+[inputs.veadotube]
+url = "gh:koffydrop/veadotube-nix"
+
+[inputs.snes]
+url = "srht:~mulfok/snes-flakes"
+
+[inputs.ironbar]
+url = "gh:JakeStanger/ironbar"
