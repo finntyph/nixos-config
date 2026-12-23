@@ -1,9 +1,9 @@
 { pkgs, ... }:
 {
-  # Enables Gnome Keyring to store secrets for applications. 
+  # Enables Keyring to store secrets for applications 
   security.soteria.enable = true;
 
-  # Enable Sway.
+  # Enable Sway
   programs.sway = {
     enable = true;
     package = pkgs.swayfx;

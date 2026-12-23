@@ -3,7 +3,6 @@
     "home-manager": "github:nix-community/home-manager",
     "ironbar": "github:JakeStanger/ironbar",
     "nix-gaming": "github:fufexan/nix-gaming",
-    "nixpkgs-unstable": "github:NixOS/nixpkgs/nixos-unstable",
     "snes": "git+https://git.sr.ht/~mulfok/snes-flakes",
     "stylix": "github:nix-community/stylix",
     "veadotube": "github:koffydrop/veadotube-nix"
@@ -34,14 +33,6 @@
     "narHash": "sha256-QKHmbIj6qVg3MSohrt5zDvAmTmyF1krGIA7tIPquA3U=",
     "lastModified": 1798003874,
     "public": true
-  },
-  "nixpkgs": {
-    "type": "github",
-    "owner": "NixOS",
-    "repo": "nixpkgs",
-    "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
-    "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
-    "lastModified": 1797493581
   },
   "nixpkgs-unstable": {
     "type": "github",

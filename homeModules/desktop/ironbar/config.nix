@@ -44,8 +44,6 @@
         icons.muted = "M";
 
         icons.mic = "M";
-
-        on_click_right = "/home/aaron/.scripts/audio-switch";
       }
       {
         type = "clock";

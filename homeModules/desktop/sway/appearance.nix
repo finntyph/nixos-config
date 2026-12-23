@@ -1,11 +1,8 @@
-{ pkgs, ... }:
+{ ... }:
 {
   wayland.windowManager.sway.config = {
 
-    # Use Ironbar as default bar
-    bars = [
-      { command = "${pkgs.ironbar}/bin/ironbar"; }
-    ];
+    bars = [ ];
 
     # Remove titlebar
     window = {
