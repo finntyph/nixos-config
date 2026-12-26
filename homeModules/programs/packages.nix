@@ -2,7 +2,11 @@
 {
   home.packages = with pkgs; [
     (inputs.veadotube.packages."x86_64-linux".veadotube-mini.override {
-      overrideSrc = /home/finn/nixos-config/pkgs/veadotube-mini.zip;
+      # the .zip name tells the build how to unpack it
+      overrideSrc = builtins.path {
+        path = inputs.veadotube-zip.outPath;
+        name = "veadotube-mini.zip";
+      };
     })
     brightnessctl
     discord

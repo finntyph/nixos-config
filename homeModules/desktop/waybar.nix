@@ -3,7 +3,7 @@
   programs.waybar = {
     enable = true;
     systemd.enable = true;
-    systemd.targets = [ "mango-session.target" ];
+    systemd.targets = [ "umbriel-session.target" ];
 
     settings.mainBar = {
       layer = "top";
@@ -12,7 +12,7 @@
 
       modules-left = [
         "custom/logo"
-        "mango/workspaces"
+        "ext/workspaces"
         "mpris"
       ];
       modules-center = [ "clock" ];
@@ -22,15 +22,13 @@
         "custom/power"
       ];
 
-      "mango/workspaces" = {
+      "ext/workspaces" = {
         format = "{icon}";
         format-icons = {
           active = "";
           default = "";
         };
-        hide-empty = true;
         on-click = "activate";
-        on-click-right = "deactivate";
         sort-by-id = true;
       };
       clock.format = "{:%I:%M %p}";
@@ -46,7 +44,7 @@
         max-volume = 100;
       };
       "custom/logo" = {
-        format = " MangoWM";
+        format = " Umbriel";
         tooltip = false;
         tooltip-format = "App launcher";
         on-click = "pkill fuzzel || fuzzel";
@@ -55,12 +53,7 @@
       "custom/power" = {
         format = "⏻ ";
         tooltip = false;
-        menu = "on-click";
-        menu-actions = {
-          shutdown = "shutdown";
-          reboot = "reboot";
-          suspend = "suspend";
-        };
+        on-click = "printf 'suspend\nreboot\npoweroff' | fuzzel --dmenu | xargs -r systemctl";
       };
       tray = {
         spacing = 5;

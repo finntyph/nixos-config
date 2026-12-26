@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
   stylix = {
     enable = true;
@@ -49,7 +49,7 @@
       dark = "Papirus-Dark";  
     };
      
-    image = /data/shared/Pictures/wallpapers/pokemon-village.jpg;
+    image = "${inputs.wallpaper}";
 
     polarity = "dark";
   };

@@ -7,7 +7,6 @@
     shell = pkgs.zsh;
     extraGroups = [
       "wheel"
-      "input"
       "audio"
       "video"
       "dialout"

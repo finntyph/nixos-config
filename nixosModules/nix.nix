@@ -2,8 +2,7 @@
 {
   nix = {
     nixPath = [
-      "nixpkgs=${inputs.nixpkgs-unstable.outPath}"
-      "nixos-config=/home/finn/nixos-config/configuration.nix"
+      "nixpkgs=${inputs.nixpkgs.outPath}"
     ];
     settings = {
       experimental-features = [
@@ -21,6 +20,4 @@
       options = "--delete-older-than 14d";
     };
   };
-
-  programs.tack.enable = true;
 }
