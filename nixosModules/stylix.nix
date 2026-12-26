@@ -30,7 +30,7 @@
 
       sizes = {
         applications = 12;
-        desktop = 18;
+        desktop = 12;
         popups = 12;
         terminal = 12;
       };
@@ -38,7 +38,7 @@
     
     opacity = {
       applications = 1;
-      desktop = 0.9;
+      desktop = 0.95;
       terminal = 0.85;
     };
 
