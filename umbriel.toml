@@ -28,6 +28,9 @@ brightness = 0.9
 contrast = 0.9
 saturation = 1.1
 
+[input.focus]
+follows_mouse = "sloppy"
+
 [input.keyboard]
 layout = "mtgap-custom,us"
 options = "caps:backspace,grp:alts_toggle"
@@ -71,6 +74,7 @@ focus_at_startup = true
 "Mod" = "unbind"
 "Mod+Space" = "spawn fuzzel"
 "Mod+Q" = { action = "window-close", repeat = false }
+"Mod+E" = "spawn luciole"
 "Mod+Ctrl+L" = { action = "session-lock", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
