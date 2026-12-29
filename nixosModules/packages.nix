@@ -9,7 +9,6 @@
       pkgs.perl
       pkgs.slurp
       pkgs.sway-contrib.grimshot
-      pkgs.ungoogled-chromium
       pkgs.virt-manager
       pkgs.wget
     ];

@@ -5,6 +5,7 @@
 
     profiles.default = {
       isDefault = true;
+      extensions.force = true;
     };
 
     policies = {
@@ -34,6 +35,7 @@
 
   stylix.targets.firefox = {
     enable = true;
+    colorTheme.enable = true;
     profileNames = [ "default" ];
   };
 }

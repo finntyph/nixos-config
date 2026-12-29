@@ -29,11 +29,11 @@
 
     # local files that live outside the repo
     wallpaper = {
-      url = "file+file:///data/shared/Pictures/wallpapers/pokemon-village.jpg";
+      url = "file+file:///data/shared/Pictures/wallpapers/yournamebutpokemon.png";
       flake = false;
     };
     veadotube-zip = {
-      url = "file+file:///home/finn/nixos-config/pkgs/veadotube-mini.zip";
+      url = "file+file:///home/finn/Downloads/veadotube-mini.zip";
       flake = false;
     };
   };

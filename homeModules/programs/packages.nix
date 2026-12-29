@@ -10,6 +10,7 @@
     })
     brightnessctl
     discord
+    gimp
     grim
     krita
     osu-lazer-bin

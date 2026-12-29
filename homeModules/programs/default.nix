@@ -1,8 +1,9 @@
 { ... }:
 {
   imports = [
+    ./chromium.nix
     ./fastfetch.nix
-    ./firefox.nix
+    # ./firefox.nix
     ./ghostty.nix
     ./git.nix
     ./helix.nix

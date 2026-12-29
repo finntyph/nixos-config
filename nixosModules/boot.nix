@@ -19,12 +19,14 @@
       timeout = 3;
     };
 
-    kernelPackages = pkgs.linuxPackages_zen;
+    # zen kernel with mwprocapture override so it can build lol
+    kernelPackages = pkgs.linuxPackages_zen.extend (final: prev: {
+      mwprocapture = prev.mwprocapture.overrideAttrs (old: {
+        makeFlags = old.makeFlags ++ final.kernelModuleMakeFlags;
+      });
+    });
     extraModulePackages = [
       config.boot.kernelPackages.gcadapter-oc-kmod
-      (config.boot.kernelPackages.mwprocapture.overrideAttrs (old: {
-        makeFlags = old.makeFlags ++ config.boot.kernelPackages.kernelModuleMakeFlags;
-      }))
     ];
     kernelModules = [
       "gcadapter-oc"

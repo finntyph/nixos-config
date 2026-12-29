@@ -38,7 +38,7 @@
     
     opacity = {
       applications = 1;
-      desktop = 0.95;
+      desktop = 0.9;
       terminal = 0.85;
     };
 
